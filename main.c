@@ -23,7 +23,7 @@ int main(void)
 printf(" ________________________ \n");
 printf("| STUDENT RECORD MANAGER |\n");
 printf("|-----+------------------|\n");
-printf("| Name:Mofi  Id:V26CE3M7 |\n");
+printf("| Name:faijul Id:V26CE3F1|\n");
 printf("|-----+------------------|\n");
 printf("| Key | Option           |\n");
 printf("+-----+------------------+\n");
